@@ -1,0 +1,7 @@
+{
+  "name": "EcoUnity",
+  "description": "A digital platform for organizing and tracking environmental cleaning campaigns, promoting a plastic-free culture through community action and rewards.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
